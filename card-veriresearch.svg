@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="436" height="168" viewBox="0 0 436 168">
+<title>VeriResearch — Check claims against source evidence.</title>
+<rect x=".5" y=".5" width="435" height="167" rx="17" fill="#edf1de" stroke="#507453" stroke-opacity=".42"/>
+<path d="M18 116h400" stroke="#507453" stroke-opacity=".3"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#1e4534">
+<text x="21" y="29" font-size="10.5" font-weight="bold" letter-spacing="1.35">01  /  AI VERIFICATION</text>
+<text x="21" y="69" font-size="24" font-weight="bold">VeriResearch</text>
+<text x="21" y="94" font-size="12.5">Check claims against source evidence.</text>
+<text x="21" y="146" font-family="monospace" font-size="9.8" letter-spacing=".3">PYTHON  /  FASTAPI  /  LANGGRAPH</text>
+<path d="M407 146l8-8m-7 0h7v7" fill="none" stroke="#1e4534" stroke-width="1.6" stroke-linecap="round"/>
+</g><g fill="none" stroke="#507453" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="333" y="41" width="50" height="56" rx="7"/><path d="M345 56h24m-24 10h24m-24 10h11"/><circle cx="384" cy="91" r="13" fill="#edf1de"/><path d="m378 91 4 4 7-8"/></g></svg>

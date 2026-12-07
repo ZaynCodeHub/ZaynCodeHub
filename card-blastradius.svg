@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="436" height="168" viewBox="0 0 436 168">
+<title>BlastRadius — Trace downstream impact in ML pipelines.</title>
+<rect x=".5" y=".5" width="435" height="167" rx="17" fill="#f2ecdf" stroke="#84683f" stroke-opacity=".42"/>
+<path d="M18 116h400" stroke="#84683f" stroke-opacity=".3"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#51442c">
+<text x="21" y="29" font-size="10.5" font-weight="bold" letter-spacing="1.35">03  /  ML INFRASTRUCTURE</text>
+<text x="21" y="69" font-size="24" font-weight="bold">BlastRadius</text>
+<text x="21" y="94" font-size="12.5">Trace downstream impact in ML pipelines.</text>
+<text x="21" y="146" font-family="monospace" font-size="9.8" letter-spacing=".3">ML LINEAGE  /  PYTHON</text>
+<path d="M407 146l8-8m-7 0h7v7" fill="none" stroke="#51442c" stroke-width="1.6" stroke-linecap="round"/>
+</g><g fill="none" stroke="#84683f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m339 69 24-19 30 19-30 23-24-23m24-19v42"/><circle cx="339" cy="69" r="6" fill="#f2ecdf"/><circle cx="363" cy="50" r="6" fill="#f2ecdf"/><circle cx="363" cy="92" r="6" fill="#f2ecdf"/><circle cx="393" cy="69" r="7" fill="#f2ecdf"/></g></svg>

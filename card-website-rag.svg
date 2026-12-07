@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="436" height="168" viewBox="0 0 436 168">
+<title>Website RAG Assistant — Answer questions using indexed web pages.</title>
+<rect x=".5" y=".5" width="435" height="167" rx="17" fill="#e8eeea" stroke="#587d70" stroke-opacity=".42"/>
+<path d="M18 116h400" stroke="#587d70" stroke-opacity=".3"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#2e4d43">
+<text x="21" y="29" font-size="10.5" font-weight="bold" letter-spacing="1.35">04  /  RETRIEVAL</text>
+<text x="21" y="69" font-size="21" font-weight="bold">Website RAG Assistant</text>
+<text x="21" y="94" font-size="12.5">Answer questions using indexed web pages.</text>
+<text x="21" y="146" font-family="monospace" font-size="9.8" letter-spacing=".3">LANGCHAIN  /  CHROMA  /  GEMINI</text>
+<path d="M407 146l8-8m-7 0h7v7" fill="none" stroke="#2e4d43" stroke-width="1.6" stroke-linecap="round"/>
+</g><g fill="none" stroke="#587d70" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="327" y="43" width="74" height="50" rx="7"/><path d="M328 56h72M338 49h2m6 0h2m6 0h2m-16 17h23m-23 9h16"/><circle cx="381" cy="75" r="9" fill="#e8eeea"/><path d="m387 82 9 9"/></g></svg>

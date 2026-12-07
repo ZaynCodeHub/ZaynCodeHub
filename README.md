@@ -9,10 +9,22 @@ I build software and AI tools, from checking whether a source supports a claim t
 
 ## Selected projects
 
-_Open a project below for an engineering note and a starting point in the code._
+<p>
+  <a href="https://github.com/ZaynCodeHub/VeriResearch"><img src="card-veriresearch.svg" alt="VeriResearch — Check claims against source evidence." width="49%"></a>
+  <a href="https://github.com/ZaynCodeHub/HookRelay"><img src="card-hookrelay.svg" alt="HookRelay — Retry webhooks when receivers go offline." width="49%"></a>
+</p>
+
+<p>
+  <a href="https://github.com/ZaynCodeHub/BlastRadius"><img src="card-blastradius.svg" alt="BlastRadius — Trace downstream impact in ML pipelines." width="49%"></a>
+  <a href="https://github.com/ZaynCodeHub/Chat-with-Website-RAG-Application"><img src="card-website-rag.svg" alt="Website RAG Assistant — Answer questions using indexed web pages." width="49%"></a>
+</p>
+
+### Project walkthroughs
+
+_Click a card for the source code, or expand a walkthrough below for the design decisions._
 
 <details>
-<summary><strong>VeriResearch</strong> · AI verification · Checks AI-generated research claims against the source material instead of treating fluent prose as evidence.</summary>
+<summary><strong>VeriResearch</strong> · AI verification</summary>
 
 **Stack:** Python · FastAPI · LangGraph · React
 
@@ -25,7 +37,7 @@ _Open a project below for an engineering note and a starting point in the code._
 </details>
 
 <details>
-<summary><strong>HookRelay</strong> · Backend infrastructure · Delivers webhooks with a retry pipeline built for receivers that go offline or time out.</summary>
+<summary><strong>HookRelay</strong> · Backend infrastructure</summary>
 
 **Stack:** C# · ASP.NET Core · PostgreSQL · React
 
@@ -38,7 +50,7 @@ _Open a project below for an engineering note and a starting point in the code._
 </details>
 
 <details>
-<summary><strong>BlastRadius</strong> · ML infrastructure · Traces which downstream datasets and models may be affected when an upstream asset changes.</summary>
+<summary><strong>BlastRadius</strong> · ML infrastructure</summary>
 
 **Stack:** Python · ML lineage
 
@@ -51,7 +63,7 @@ _Open a project below for an engineering note and a starting point in the code._
 </details>
 
 <details>
-<summary><strong>Website RAG Assistant</strong> · Retrieval · Answers questions about a website using passages retrieved from its indexed pages.</summary>
+<summary><strong>Website RAG Assistant</strong> · Retrieval</summary>
 
 **Stack:** Python · LangChain · Chroma · Gemini
 
